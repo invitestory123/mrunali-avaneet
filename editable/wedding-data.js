@@ -30,18 +30,18 @@ window.WEDDING_DATA = {
     },
   },
   invitationLead:
-    "With the divine blessings of Lord Ganesha, together with their families, cordially invite you to celebrate the wedding of",
+    "With the divine blessings of Lord Ganesha, together with their families, cordially invite you to celebrate the Hastmelap of",
   beautifulBeginning: {
     title: "A Beautiful Beginning",
     paragraphs: [
-      "With hearts full of gratitude and joy, we, the Bhatt family, warmly invite you to join us in celebrating the wedding of our beloved daughter, Mrunali, with Avneet, as they begin their beautiful journey together.",
+      "With hearts full of gratitude and joy, we, the Bhatt family, warmly invite you to join us in celebrating the Hastmelap of our beloved daughter, Mrunali, with Avneet, as they begin their beautiful journey together.",
       "Surrounded by love, laughter and cherished blessings, we look forward to welcoming you for a memorable celebration in the beautiful city of Vadodara.",
       "Your presence and blessings will make this special occasion even more meaningful to our family.",
     ],
   },
-  dateISO: "2027-01-28T19:00:00+05:30",
-  dateLabel: "28 & 29 January 2027",
-  timeLabel: "Sangeet · 7:00 PM | Hastmelap · 5:30 PM",
+  dateISO: "2027-01-29T17:30:00+05:30",
+  dateLabel: "29 January 2027",
+  timeLabel: "Hastmelap · 5:30 PM",
   venue: {
     name: "Laxmi Vilas Palace, Gate No. 3",
     address: "Vadodara, Gujarat",
@@ -49,15 +49,6 @@ window.WEDDING_DATA = {
     mapsUrl: "https://maps.app.goo.gl/Hbvoeg6aRLytaiYG6?g_st=iw",
   },
   events: [
-    {
-      title: "Sangeet",
-      dateISO: "2027-01-28T19:00:00+05:30",
-      dateLabel: "Thursday, 28 January 2027",
-      timeLabel: "7:00 PM",
-      venue: "Laxmi Vilas Palace, Gate No. 3, Vadodara",
-      mapsUrl: "https://maps.app.goo.gl/Hbvoeg6aRLytaiYG6?g_st=iw",
-      durationHours: 4,
-    },
     {
       title: "Hastmelap",
       dateISO: "2027-01-29T17:30:00+05:30",
@@ -70,10 +61,10 @@ window.WEDDING_DATA = {
   ],
   hero: {
     kicker: "",
-    eyebrow: "28 & 29 January 2027",
+    eyebrow: "29 January 2027",
     blessing: "Two hearts, one forever",
   },
-  countdownHeading: "Until the wedding celebrations begin",
+  countdownHeading: "Until the Hastmelap begins",
   story: {
     title: "The Two of Them",
     subtitle: "With the blessings of their families",
