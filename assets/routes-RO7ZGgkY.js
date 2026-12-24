@@ -71,7 +71,7 @@ function Dd(){
         (0,X.jsx)(`p`,{className:`inv-serif`,style:{fontSize:`clamp(2rem, 7.6vw, 2.85rem)`,lineHeight:1.12,fontStyle:`italic`,color:`#5c1020`,textShadow:halo,marginTop:`0.1rem`},children:`Lord Ganesha`})
       ]}),
       (0,X.jsx)(Z.div,{initial:{opacity:0,scaleX:.5},animate:{opacity:1,scaleX:1},transition:{duration:.9,delay:.3},style:{width:`100%`},children:(0,X.jsx)(GaneshaDivider,{})}),
-      (0,X.jsxs)(Z.p,{initial:{opacity:0,y:10},animate:{opacity:1,y:0},transition:{duration:.95,delay:.4},className:`inv-serif`,style:{fontSize:`clamp(1.18rem, 4.1vw, 1.45rem)`,lineHeight:1.38,fontStyle:`italic`,color:`#5c1020`,textShadow:halo,maxWidth:`21rem`},children:[`Together with their families,`,(0,X.jsx)(`br`,{}),`cordially invite you to celebrate`,(0,X.jsx)(`br`,{}),`the Hastmelap of`]}),
+      (0,X.jsxs)(Z.p,{initial:{opacity:0,y:10},animate:{opacity:1,y:0},transition:{duration:.95,delay:.4},className:`inv-serif`,style:{fontSize:`clamp(1.18rem, 4.1vw, 1.45rem)`,lineHeight:1.38,fontStyle:`italic`,color:`#5c1020`,textShadow:halo,maxWidth:`21rem`},children:[`Together with their families,`,(0,X.jsx)(`br`,{}),`cordially invite you to celebrate`,(0,X.jsx)(`br`,{}),`the wedding of`]}),
       (0,X.jsxs)(Z.div,{initial:{opacity:0,y:16,filter:`blur(4px)`},animate:{opacity:1,y:0,filter:`blur(0px)`},transition:{duration:1.2,delay:.55,ease:[.22,1,.36,1]},style:{marginTop:`0.95rem`,width:`100%`},children:[
         (0,X.jsx)(`h1`,{className:`font-display`,style:{fontSize:`clamp(2.4rem, 9.8vw, 4rem)`,lineHeight:1.08,color:`#5c1020`,textShadow:halo},children:f.bride.name}),
         (0,X.jsxs)(`div`,{className:`flex items-center justify-center`,style:{gap:`0.75rem`,margin:`0.35rem auto`,maxWidth:`16rem`},children:[
@@ -89,7 +89,7 @@ function Dd(){
 }
 
 function BeautifulBeginning(){
-  let bb=o.beautifulBeginning||{title:`A Beautiful Beginning`,paragraphs:[`With hearts full of gratitude and joy, we, the Bhatt family, warmly invite you to join us in celebrating the Hastmelap of our beloved daughter, Mrunali, with Avneet, as they begin their beautiful journey together.`,`Surrounded by love, laughter and cherished blessings, we look forward to welcoming you for a memorable celebration in the beautiful city of Vadodara.`,`Your presence and blessings will make this special occasion even more meaningful to our family.`]};
+  let bb=o.beautifulBeginning||{title:`A Beautiful Beginning`,paragraphs:[`With hearts full of gratitude and joy, we, the Bhatt family, warmly invite you to join us in celebrating the wedding of our beloved daughter, Mrunali, with Avneet, as they begin their beautiful journey together.`,`Surrounded by love, laughter and cherished blessings, we look forward to welcoming you for a memorable celebration in the beautiful city of Vadodara.`,`Your presence and blessings will make this special occasion even more meaningful to our family.`]};
   return (0,X.jsx)(`section`,{style:{padding:`2.25rem 1.25rem`,background:`linear-gradient(180deg, #fdf8ef 0%, #f6ebdb 50%, #fdf8ef 100%)`},children:(0,X.jsx)($,{children:(0,X.jsxs)(`div`,{style:{maxWidth:`34rem`,margin:`0 auto`,padding:`2.5rem 1.6rem`,textAlign:`center`,background:`#f6ebdb`,borderRadius:`1.6rem`,border:`1px solid rgba(201,166,107,0.55)`,boxShadow:`0 18px 44px -26px rgba(90,18,32,0.22)`},children:[
     (0,X.jsx)(`h2`,{className:`inv-script`,style:{fontSize:`clamp(2.3rem, 8vw, 3.2rem)`,color:`#6b1020`,marginBottom:`1rem`},children:bb.title}),
     bb.paragraphs.map((p,idx)=>(0,X.jsx)(`p`,{className:`inv-serif`,style:{fontSize:`1.15rem`,lineHeight:1.65,color:`#4a3028`,marginTop:idx===0?`0.25rem`:`1rem`,maxWidth:`28rem`,marginLeft:`auto`,marginRight:`auto`},children:p},idx)),
@@ -144,7 +144,7 @@ function Id({value:e,label:t}){
 function Ld(){
   let e=new Date(o.dateISO).getTime(),[t,n]=(0,s.useState)({days:0,hours:0,minutes:0,seconds:0});
   (0,s.useEffect)(()=>{n(Fd(e));let iv=setInterval(()=>n(Fd(e)),1e3);return()=>clearInterval(iv)},[e]);
-  let heading=o.countdownHeading||`Until the Hastmelap begins`;
+  let heading=o.countdownHeading||`Until the wedding begins`;
   return (0,X.jsxs)(`section`,{className:`relative overflow-hidden`,style:{padding:`2.75rem 1.25rem`,background:`linear-gradient(180deg, #fdf8ef 0%, #f5e9dc 55%, #fdf8ef 100%)`},children:[
     (0,X.jsx)(Cd,{count:5,className:`opacity-60`,travel:1.1}),
     (0,X.jsxs)(`div`,{className:`relative`,style:{maxWidth:`44rem`,margin:`0 auto`,textAlign:`center`},children:[

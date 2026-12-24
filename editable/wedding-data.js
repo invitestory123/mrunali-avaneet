@@ -30,11 +30,11 @@ window.WEDDING_DATA = {
     },
   },
   invitationLead:
-    "With the divine blessings of Lord Ganesha, together with their families, cordially invite you to celebrate the Hastmelap of",
+    "With the divine blessings of Lord Ganesha, together with their families, cordially invite you to celebrate the wedding of",
   beautifulBeginning: {
     title: "A Beautiful Beginning",
     paragraphs: [
-      "With hearts full of gratitude and joy, we, the Bhatt family, warmly invite you to join us in celebrating the Hastmelap of our beloved daughter, Mrunali, with Avneet, as they begin their beautiful journey together.",
+      "With hearts full of gratitude and joy, we, the Bhatt family, warmly invite you to join us in celebrating the wedding of our beloved daughter, Mrunali, with Avneet, as they begin their beautiful journey together.",
       "Surrounded by love, laughter and cherished blessings, we look forward to welcoming you for a memorable celebration in the beautiful city of Vadodara.",
       "Your presence and blessings will make this special occasion even more meaningful to our family.",
     ],
@@ -64,7 +64,7 @@ window.WEDDING_DATA = {
     eyebrow: "29 January 2027",
     blessing: "Two hearts, one forever",
   },
-  countdownHeading: "Until the Hastmelap begins",
+  countdownHeading: "Until the wedding begins",
   story: {
     title: "The Two of Them",
     subtitle: "With the blessings of their families",
